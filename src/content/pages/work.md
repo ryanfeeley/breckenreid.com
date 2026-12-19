@@ -12,7 +12,7 @@ number: 2
 pagetype:
   - main
 ---
-![One image from a series of posters created for Algonquin Park in Canada](/img/webglaze_algonquintrio.jpg)
+![One image from a series of posters created for Algonquin Park in Canada](/img/webglaze_algonquintrio.jpg "3 images from a series of posters")
 
 ### Illustrated Books
 
